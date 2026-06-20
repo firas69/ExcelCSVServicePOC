@@ -1,0 +1,4 @@
+# Frozen evaluation checks source bytes. Preserve them across Windows checkouts.
+*.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+requirements.txt -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+requirements-ai.txt -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

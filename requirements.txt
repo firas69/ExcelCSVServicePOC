@@ -1,0 +1,9 @@
+# M01 legacy baseline on Windows x64, CPython 3.13.7
+pandas==3.1.2
+openpyxl==3.1.5
+streamlit==1.68.0
+pytest==9.2.0
+RapidFuzz==3.14.3
+defusedxml==0.7.1
+iso4217==1.16.20260101
+numpy==2.5.5
