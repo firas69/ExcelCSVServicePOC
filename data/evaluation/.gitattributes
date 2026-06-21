@@ -1,0 +1,4 @@
+# CSV record IDs and manifests depend on the literal UTF-8/LF bytes.
+*.csv text eol=lf
+*.jsonl text eol=lf
+*.json text eol=lf
