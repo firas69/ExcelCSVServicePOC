@@ -1,0 +1,20 @@
+{
+  "version": "m01-v1",
+  "status": "sealed",
+  "seed": 731942,
+  "sealed_on": "2026-12-09",
+  "review": {
+    "date": "2026-12-09",
+    "reviewer": "Independent AI-assisted review using ChatGPT",
+    "scope": "Source descriptions and declared pricing conventions in LABEL_REVIEW.md",
+    "accepted": ["identity labels", "pricing eligibility labels", "row-level invalidation labels"],
+    "label_corrections": 0
+  },
+  "verification": "Get-FileHash -Algorithm SHA256 on both original manifest files matched the reviewer-supplied identifiers. All eight referenced files matched their SHA-256 entries.",
+  "manifest_sha256": {
+    "dev": "e4b614cbca92b2ec283c675e32f076c42e8719e17d261ba184c1d7a2a86c5c7c",
+    "held_out": "008e1e5b57b373955b16f564446000bc818cbfea989c67c1981d5a448c860eb2"
+  },
+  "held_out_use": "Integrity checks, independent label review, and evaluation after freezing model, rules and thresholds. Use development data for all tuning, selection and rule development.",
+  "claim_scope": "Controlled synthetic benchmark. Both splits share generation patterns."
+}

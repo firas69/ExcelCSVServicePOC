@@ -1,0 +1,61 @@
+{
+  "version": "m01-v1",
+  "split": "held_out",
+  "seed": 731942,
+  "families": [
+    "badge",
+    "blotter",
+    "bookend",
+    "carbon",
+    "chalk",
+    "clip",
+    "clipboard",
+    "compass",
+    "dictation_recorder",
+    "divider",
+    "envelope",
+    "eraser",
+    "flag",
+    "folder",
+    "glue",
+    "ink",
+    "inkpad",
+    "label",
+    "marker",
+    "notepad",
+    "paperweight",
+    "pen",
+    "pinboard",
+    "pins",
+    "portable_ssd",
+    "pouch",
+    "protractor",
+    "punch",
+    "rubberband",
+    "ruler",
+    "scissors",
+    "sharpener",
+    "sleeve",
+    "stamp",
+    "stapler",
+    "staples",
+    "tray"
+  ],
+  "sha256": {
+    "internal.csv": "a3a544778f48eb5c6663657e3aeaec1a67d8c9eee14bdf63e39d945e53c96ca9",
+    "supplier.csv": "c3aa04361c7a7049ee3b710e24899500de221ecbcd8572fd17a7e0975d5ecb2e",
+    "ground_truth.jsonl": "79607c4691fbac576f1e6cae19c0fc65e42dc6c48551682492e950811ab8f8fb",
+    "row_labels.jsonl": "0496a15aa90fd300fa8e6d30fe2ce769725facaf3dbee01fcbb6cb2037806037"
+  },
+  "rows": {
+    "internal": 40,
+    "supplier": 74
+  },
+  "declaration": {
+    "currency": "USD",
+    "tax_basis": "exclusive",
+    "price_unit": "each",
+    "sku_namespace": "shared",
+    "import_profile": "dot_decimal"
+  }
+}

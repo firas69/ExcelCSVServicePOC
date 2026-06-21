@@ -1,0 +1,6 @@
+{"family": "roller", "reason": "duplicate_sku", "row_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:16", "row_label": "invalid"}
+{"family": "roller", "reason": "duplicate_sku", "row_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:11", "row_label": "invalid"}
+{"family": "roller", "reason": "duplicate_sku", "row_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:18", "row_label": "invalid"}
+{"family": "roller", "reason": "duplicate_sku", "row_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:26", "row_label": "invalid"}
+{"family": "roller", "reason": "unparseable_cost", "row_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:15", "row_label": "invalid"}
+{"family": "trowel", "reason": "no_catalog_equivalent", "row_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:16", "row_label": "supplier_only"}

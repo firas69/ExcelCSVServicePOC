@@ -1,0 +1,37 @@
+{
+  "version": "m01-v1",
+  "split": "dev",
+  "seed": 731942,
+  "families": [
+    "brush",
+    "chisel",
+    "clamp",
+    "cordless_drill",
+    "level",
+    "paint",
+    "pliers",
+    "roller",
+    "saw",
+    "sd_card",
+    "tape",
+    "trowel",
+    "vise"
+  ],
+  "sha256": {
+    "internal.csv": "8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087",
+    "supplier.csv": "ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a",
+    "ground_truth.jsonl": "4fc87885021b851ab7c1e7899dfd496d7c151e840bb8c30854f92432ad13eac6",
+    "row_labels.jsonl": "351d81faf967c16b6105e2161d465ca13bee035cf2514ca667cf787b8592af2e"
+  },
+  "rows": {
+    "internal": 16,
+    "supplier": 26
+  },
+  "declaration": {
+    "currency": "USD",
+    "tax_basis": "exclusive",
+    "price_unit": "each",
+    "sku_namespace": "shared",
+    "import_profile": "dot_decimal"
+  }
+}

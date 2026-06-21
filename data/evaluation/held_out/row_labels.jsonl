@@ -1,0 +1,6 @@
+{"family": "pen", "reason": "duplicate_sku", "row_id": "internal:a3a544778f48eb5c6663657e3aeaec1a67d8c9eee14bdf63e39d945e53c96ca9:csv:3", "row_label": "invalid"}
+{"family": "pen", "reason": "duplicate_sku", "row_id": "internal:a3a544778f48eb5c6663657e3aeaec1a67d8c9eee14bdf63e39d945e53c96ca9:csv:8", "row_label": "invalid"}
+{"family": "pen", "reason": "duplicate_sku", "row_id": "supplier:c3aa04361c7a7049ee3b710e24899500de221ecbcd8572fd17a7e0975d5ecb2e:csv:10", "row_label": "invalid"}
+{"family": "pen", "reason": "duplicate_sku", "row_id": "supplier:c3aa04361c7a7049ee3b710e24899500de221ecbcd8572fd17a7e0975d5ecb2e:csv:56", "row_label": "invalid"}
+{"family": "pen", "reason": "unparseable_cost", "row_id": "internal:a3a544778f48eb5c6663657e3aeaec1a67d8c9eee14bdf63e39d945e53c96ca9:csv:10", "row_label": "invalid"}
+{"family": "paperweight", "reason": "no_catalog_equivalent", "row_id": "supplier:c3aa04361c7a7049ee3b710e24899500de221ecbcd8572fd17a7e0975d5ecb2e:csv:50", "row_label": "supplier_only"}
