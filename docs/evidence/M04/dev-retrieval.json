@@ -1,0 +1,3240 @@
+{
+  "date_utc": "2026-12-10T15:44:23.215545+00:00",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.13.7",
+  "benchmark": "controlled synthetic development",
+  "config": {
+    "search_depth": 10,
+    "display_depth": 3,
+    "blocked_depth": 2,
+    "ambiguity_gap": 0.05,
+    "max_pool": 500
+  },
+  "exact_accepted": 1,
+  "eligible_cross_id_denominator": 11,
+  "source_hashes": [
+    "8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087",
+    "ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a"
+  ],
+  "manifest_sha256": "e4b614cbca92b2ec283c675e32f076c42e8719e17d261ba184c1d7a2a86c5c7c",
+  "labels_sha256": "4fc87885021b851ab7c1e7899dfd496d7c151e840bb8c30854f92432ad13eac6",
+  "lexical": {
+    "seconds": 0.0019159999210387468,
+    "mode": "lexical_fallback",
+    "degraded_reason": "model_unavailable",
+    "model_revision": null,
+    "true_hits": 8,
+    "recall_at_3": 0.7272727272727273,
+    "proposals": 36,
+    "labeled_hard_negatives_proposed": 1,
+    "hard_negatives_blocked_in_union": 4,
+    "lexical_top10_true_hits": 11,
+    "semantic_top10_true_hits": 0,
+    "candidates": [
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:1",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:1",
+        "lexical_score": 0.42105263157894735,
+        "cosine_score": null,
+        "rank_score": 0.42105263157894735,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "12",
+              "unit": "items",
+              "source": "product_name[15:23]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "12",
+              "unit": "items",
+              "source": "product_name[0:10]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:1",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:10",
+        "lexical_score": 0.4,
+        "cosine_score": null,
+        "rank_score": 0.4,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "12",
+              "unit": "items",
+              "source": "product_name[15:23]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "a7",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:1",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:14",
+        "lexical_score": 0.3870967741935484,
+        "cosine_score": null,
+        "rank_score": 0.3870967741935484,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "12",
+              "unit": "items",
+              "source": "product_name[15:23]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "a7x",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:2",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:5",
+        "lexical_score": 0.4,
+        "cosine_score": null,
+        "rank_score": 0.4,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[20:27]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:2",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:23",
+        "lexical_score": 0.38888888888888884,
+        "cosine_score": null,
+        "rank_score": 0.38888888888888884,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[20:27]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:2",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:4",
+        "lexical_score": 0.3783783783783784,
+        "cosine_score": null,
+        "rank_score": 0.3783783783783784,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[20:27]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2x",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:3",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:22",
+        "lexical_score": 0.8275862068965517,
+        "cosine_score": null,
+        "rank_score": 0.8275862068965517,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "capacity",
+              "value": "2000 ml",
+              "unit": "ml",
+              "source": "product_name[9:12]",
+              "rule": "decimal_units"
+            }
+          ],
+          [
+            {
+              "attribute": "capacity",
+              "value": "2000 ml",
+              "unit": "ml",
+              "source": "product_name[0:3]",
+              "rule": "decimal_units"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:3",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:12",
+        "lexical_score": 0.5294117647058824,
+        "cosine_score": null,
+        "rank_score": 0.5294117647058824,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "capacity",
+              "value": "2000 ml",
+              "unit": "ml",
+              "source": "product_name[9:12]",
+              "rule": "decimal_units"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:3",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:2",
+        "lexical_score": 0.5142857142857142,
+        "cosine_score": null,
+        "rank_score": 0.5142857142857142,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "capacity",
+              "value": "2000 ml",
+              "unit": "ml",
+              "source": "product_name[9:12]",
+              "rule": "decimal_units"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2x",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:4",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:15",
+        "lexical_score": 0.34782608695652173,
+        "cosine_score": null,
+        "rank_score": 0.34782608695652173,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:4",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:20",
+        "lexical_score": 0.33333333333333337,
+        "cosine_score": null,
+        "rank_score": 0.33333333333333337,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:4",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:16",
+        "lexical_score": 0.30000000000000004,
+        "cosine_score": null,
+        "rank_score": 0.30000000000000004,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:5",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:12",
+        "lexical_score": 0.48484848484848486,
+        "cosine_score": null,
+        "rank_score": 0.48484848484848486,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:5",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:2",
+        "lexical_score": 0.4705882352941176,
+        "cosine_score": null,
+        "rank_score": 0.4705882352941176,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2x",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:5",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:23",
+        "lexical_score": 0.4666666666666666,
+        "cosine_score": null,
+        "rank_score": 0.4666666666666666,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:6",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:24",
+        "lexical_score": 0.5405405405405406,
+        "cosine_score": null,
+        "rank_score": 0.5405405405405406,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[18:25]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:6",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:10",
+        "lexical_score": 0.4375,
+        "cosine_score": null,
+        "rank_score": 0.4375,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[18:25]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "a7",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:6",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:11",
+        "lexical_score": 0.4324324324324324,
+        "cosine_score": null,
+        "rank_score": 0.4324324324324324,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[18:25]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:8",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:20",
+        "lexical_score": 0.4761904761904761,
+        "cosine_score": null,
+        "rank_score": 0.4761904761904761,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:8",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:19",
+        "lexical_score": 0.41666666666666663,
+        "cosine_score": null,
+        "rank_score": 0.41666666666666663,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:8",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:15",
+        "lexical_score": 0.3902439024390244,
+        "cosine_score": null,
+        "rank_score": 0.3902439024390244,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:9",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:3",
+        "lexical_score": 0.4,
+        "cosine_score": null,
+        "rank_score": 0.4,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "a7",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:9",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:5",
+        "lexical_score": 0.4,
+        "cosine_score": null,
+        "rank_score": 0.4,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "a7",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:9",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:12",
+        "lexical_score": 0.3529411764705882,
+        "cosine_score": null,
+        "rank_score": 0.3529411764705882,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "a7",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:10",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:3",
+        "lexical_score": 0.3703703703703704,
+        "cosine_score": null,
+        "rank_score": 0.3703703703703704,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "m4",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:10",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:5",
+        "lexical_score": 0.3703703703703704,
+        "cosine_score": null,
+        "rank_score": 0.3703703703703704,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "m4",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:10",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:9",
+        "lexical_score": 0.3529411764705882,
+        "cosine_score": null,
+        "rank_score": 0.3529411764705882,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "m4",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "24",
+              "unit": "items",
+              "source": "product_name[0:10]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:12",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:8",
+        "lexical_score": 0.9032258064516128,
+        "cosine_score": null,
+        "rank_score": 0.9032258064516128,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "capacity",
+              "value": "1000 GB",
+              "unit": "GB",
+              "source": "product_name[9:13]",
+              "rule": "decimal_units"
+            }
+          ],
+          [
+            {
+              "attribute": "capacity",
+              "value": "1000 GB",
+              "unit": "GB",
+              "source": "product_name[0:7]",
+              "rule": "decimal_units"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:12",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:11",
+        "lexical_score": 0.3529411764705882,
+        "cosine_score": null,
+        "rank_score": 0.3529411764705882,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "capacity",
+              "value": "1000 GB",
+              "unit": "GB",
+              "source": "product_name[9:13]",
+              "rule": "decimal_units"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:12",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:12",
+        "lexical_score": 0.3529411764705882,
+        "cosine_score": null,
+        "rank_score": 0.3529411764705882,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "capacity",
+              "value": "1000 GB",
+              "unit": "GB",
+              "source": "product_name[9:13]",
+              "rule": "decimal_units"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:13",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:10",
+        "lexical_score": 0.4,
+        "cosine_score": null,
+        "rank_score": 0.4,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "a7",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:13",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:14",
+        "lexical_score": 0.3870967741935484,
+        "cosine_score": null,
+        "rank_score": 0.3870967741935484,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "a7x",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:13",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:23",
+        "lexical_score": 0.375,
+        "cosine_score": null,
+        "rank_score": 0.375,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:14",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:5",
+        "lexical_score": 0.4705882352941176,
+        "cosine_score": null,
+        "rank_score": 0.4705882352941176,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[19:26]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:14",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:7",
+        "lexical_score": 0.3157894736842105,
+        "cosine_score": null,
+        "rank_score": 0.3157894736842105,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[19:26]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:14",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:10",
+        "lexical_score": 0.303030303030303,
+        "cosine_score": null,
+        "rank_score": 0.303030303030303,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[19:26]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "a7",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      }
+    ]
+  },
+  "hybrid_cold": {
+    "seconds": 18.478373100049794,
+    "mode": "hybrid",
+    "degraded_reason": null,
+    "model_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "true_hits": 11,
+    "recall_at_3": 1.0,
+    "proposals": 36,
+    "labeled_hard_negatives_proposed": 4,
+    "hard_negatives_blocked_in_union": 5,
+    "lexical_top10_true_hits": 11,
+    "semantic_top10_true_hits": 11,
+    "candidates": [
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:1",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:1",
+        "lexical_score": 0.42105263157894735,
+        "cosine_score": 0.7841696555668636,
+        "rank_score": 0.6565687296811895,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "12",
+              "unit": "items",
+              "source": "product_name[15:23]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "12",
+              "unit": "items",
+              "source": "product_name[0:10]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:1",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:10",
+        "lexical_score": 0.4,
+        "cosine_score": 0.3862067744518972,
+        "rank_score": 0.5465516936129744,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "12",
+              "unit": "items",
+              "source": "product_name[15:23]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "a7",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:1",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:14",
+        "lexical_score": 0.3870967741935484,
+        "cosine_score": 0.36657897387616084,
+        "rank_score": 0.5351931305658144,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "12",
+              "unit": "items",
+              "source": "product_name[15:23]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "a7x",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:2",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:7",
+        "lexical_score": 0.3589743589743589,
+        "cosine_score": 0.6186895761855666,
+        "rank_score": 0.5841595735335712,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[20:27]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:2",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:5",
+        "lexical_score": 0.4,
+        "cosine_score": 0.3834032951826283,
+        "rank_score": 0.5458508237956571,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[20:27]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:2",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:23",
+        "lexical_score": 0.38888888888888884,
+        "cosine_score": 0.13039266628643725,
+        "rank_score": 0.4770426110160537,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[20:27]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:3",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:22",
+        "lexical_score": 0.8275862068965517,
+        "cosine_score": 0.9608749840320405,
+        "rank_score": 0.904011849456286,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "capacity",
+              "value": "2000 ml",
+              "unit": "ml",
+              "source": "product_name[9:12]",
+              "rule": "decimal_units"
+            }
+          ],
+          [
+            {
+              "attribute": "capacity",
+              "value": "2000 ml",
+              "unit": "ml",
+              "source": "product_name[0:3]",
+              "rule": "decimal_units"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:3",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:12",
+        "lexical_score": 0.5294117647058824,
+        "cosine_score": 0.6422801590893749,
+        "rank_score": 0.6752759221252849,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "capacity",
+              "value": "2000 ml",
+              "unit": "ml",
+              "source": "product_name[9:12]",
+              "rule": "decimal_units"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:3",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:2",
+        "lexical_score": 0.5142857142857142,
+        "cosine_score": 0.6423589273625158,
+        "rank_score": 0.6677325889834861,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "capacity",
+              "value": "2000 ml",
+              "unit": "ml",
+              "source": "product_name[9:12]",
+              "rule": "decimal_units"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2x",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:4",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:16",
+        "lexical_score": 0.30000000000000004,
+        "cosine_score": 0.41574851006019387,
+        "rank_score": 0.5039371275150485,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:4",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:15",
+        "lexical_score": 0.34782608695652173,
+        "cosine_score": 0.20892702537020955,
+        "rank_score": 0.47614479982081326,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:4",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:20",
+        "lexical_score": 0.33333333333333337,
+        "cosine_score": 0.1625760370303324,
+        "rank_score": 0.4573106759242498,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:5",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:12",
+        "lexical_score": 0.48484848484848486,
+        "cosine_score": 0.7912768535740763,
+        "rank_score": 0.6902434558177615,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:5",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:2",
+        "lexical_score": 0.4705882352941176,
+        "cosine_score": 0.7734731989195942,
+        "rank_score": 0.6786624173769573,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2x",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:5",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:22",
+        "lexical_score": 0.4285714285714286,
+        "cosine_score": 0.5801308984639577,
+        "rank_score": 0.6093184389017037,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "capacity",
+              "value": "2000 ml",
+              "unit": "ml",
+              "source": "product_name[0:3]",
+              "rule": "decimal_units"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:6",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:24",
+        "lexical_score": 0.5405405405405406,
+        "cosine_score": 0.694590885303094,
+        "rank_score": 0.6939179915960438,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[18:25]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:6",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:11",
+        "lexical_score": 0.4324324324324324,
+        "cosine_score": 0.617210442260318,
+        "rank_score": 0.6205188267812957,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[18:25]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:6",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:3",
+        "lexical_score": 0.4242424242424242,
+        "cosine_score": 0.4459903676034828,
+        "rank_score": 0.5736188040220829,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[18:25]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:8",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:19",
+        "lexical_score": 0.41666666666666663,
+        "cosine_score": 0.49862415115446557,
+        "rank_score": 0.5829893711219497,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:8",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:20",
+        "lexical_score": 0.4761904761904761,
+        "cosine_score": 0.2504408344415289,
+        "rank_score": 0.5507054467056203,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:8",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:15",
+        "lexical_score": 0.3902439024390244,
+        "cosine_score": 0.2259424985186016,
+        "rank_score": 0.5016075758491626,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:9",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:10",
+        "lexical_score": 0.3448275862068966,
+        "cosine_score": 0.5593950151133985,
+        "rank_score": 0.5622625468817979,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "a7",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "a7",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:9",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:14",
+        "lexical_score": 0.33333333333333337,
+        "cosine_score": 0.5532015994045556,
+        "rank_score": 0.5549670665178056,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "a7",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "a7x",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:9",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:3",
+        "lexical_score": 0.4,
+        "cosine_score": 0.3382430596587217,
+        "rank_score": 0.5345607649146804,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "a7",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:10",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:13",
+        "lexical_score": 0.34782608695652173,
+        "cosine_score": 0.8794474700378068,
+        "rank_score": 0.6437749109877126,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "m4",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "m4",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:10",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:6",
+        "lexical_score": 0.33333333333333337,
+        "cosine_score": 0.8504295275186302,
+        "rank_score": 0.6292740485463242,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "m4",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "m4x",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:10",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:5",
+        "lexical_score": 0.3703703703703704,
+        "cosine_score": 0.38213679868987577,
+        "rank_score": 0.5307193848576541,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "m4",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:12",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:8",
+        "lexical_score": 0.9032258064516128,
+        "cosine_score": 0.8504128985164172,
+        "rank_score": 0.9142161278549107,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "capacity",
+              "value": "1000 GB",
+              "unit": "GB",
+              "source": "product_name[9:13]",
+              "rule": "decimal_units"
+            }
+          ],
+          [
+            {
+              "attribute": "capacity",
+              "value": "1000 GB",
+              "unit": "GB",
+              "source": "product_name[0:7]",
+              "rule": "decimal_units"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:12",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:14",
+        "lexical_score": 0.33333333333333337,
+        "cosine_score": 0.28908364973504663,
+        "rank_score": 0.48893757910042834,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "capacity",
+              "value": "1000 GB",
+              "unit": "GB",
+              "source": "product_name[9:13]",
+              "rule": "decimal_units"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "a7x",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:12",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:7",
+        "lexical_score": 0.3529411764705882,
+        "cosine_score": 0.23899506410114268,
+        "rank_score": 0.4862193542605798,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "capacity",
+              "value": "1000 GB",
+              "unit": "GB",
+              "source": "product_name[9:13]",
+              "rule": "decimal_units"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:13",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:23",
+        "lexical_score": 0.375,
+        "cosine_score": 0.48058675921033445,
+        "rank_score": 0.5576466898025836,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:13",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:4",
+        "lexical_score": 0.36363636363636365,
+        "cosine_score": 0.4743241365255426,
+        "rank_score": 0.5503992159495674,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2x",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:13",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:20",
+        "lexical_score": 0.3529411764705882,
+        "cosine_score": 0.20993438072317586,
+        "rank_score": 0.4789541834160881,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:14",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:5",
+        "lexical_score": 0.4705882352941176,
+        "cosine_score": 0.5384251219767607,
+        "rank_score": 0.619900398141249,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[19:26]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:14",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:7",
+        "lexical_score": 0.3157894736842105,
+        "cosine_score": 0.4149051502090694,
+        "rank_score": 0.5116210243943726,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[19:26]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:14",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:13",
+        "lexical_score": 0.2666666666666667,
+        "cosine_score": 0.49185062074775004,
+        "rank_score": 0.5062959885202709,
+        "lexical_top10": false,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[19:26]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "m4",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      }
+    ]
+  },
+  "hybrid_warm": {
+    "seconds": 0.0034275000216439366,
+    "mode": "hybrid",
+    "degraded_reason": null,
+    "model_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "true_hits": 11,
+    "recall_at_3": 1.0,
+    "proposals": 36,
+    "labeled_hard_negatives_proposed": 4,
+    "hard_negatives_blocked_in_union": 5,
+    "lexical_top10_true_hits": 11,
+    "semantic_top10_true_hits": 11,
+    "candidates": [
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:1",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:1",
+        "lexical_score": 0.42105263157894735,
+        "cosine_score": 0.7841696555668636,
+        "rank_score": 0.6565687296811895,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "12",
+              "unit": "items",
+              "source": "product_name[15:23]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "12",
+              "unit": "items",
+              "source": "product_name[0:10]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:1",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:10",
+        "lexical_score": 0.4,
+        "cosine_score": 0.3862067744518972,
+        "rank_score": 0.5465516936129744,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "12",
+              "unit": "items",
+              "source": "product_name[15:23]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "a7",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:1",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:14",
+        "lexical_score": 0.3870967741935484,
+        "cosine_score": 0.36657897387616084,
+        "rank_score": 0.5351931305658144,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "12",
+              "unit": "items",
+              "source": "product_name[15:23]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "a7x",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:2",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:7",
+        "lexical_score": 0.3589743589743589,
+        "cosine_score": 0.6186895761855666,
+        "rank_score": 0.5841595735335712,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[20:27]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:2",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:5",
+        "lexical_score": 0.4,
+        "cosine_score": 0.3834032951826283,
+        "rank_score": 0.5458508237956571,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[20:27]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:2",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:23",
+        "lexical_score": 0.38888888888888884,
+        "cosine_score": 0.13039266628643725,
+        "rank_score": 0.4770426110160537,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[20:27]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:3",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:22",
+        "lexical_score": 0.8275862068965517,
+        "cosine_score": 0.9608749840320405,
+        "rank_score": 0.904011849456286,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "capacity",
+              "value": "2000 ml",
+              "unit": "ml",
+              "source": "product_name[9:12]",
+              "rule": "decimal_units"
+            }
+          ],
+          [
+            {
+              "attribute": "capacity",
+              "value": "2000 ml",
+              "unit": "ml",
+              "source": "product_name[0:3]",
+              "rule": "decimal_units"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:3",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:12",
+        "lexical_score": 0.5294117647058824,
+        "cosine_score": 0.6422801590893749,
+        "rank_score": 0.6752759221252849,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "capacity",
+              "value": "2000 ml",
+              "unit": "ml",
+              "source": "product_name[9:12]",
+              "rule": "decimal_units"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:3",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:2",
+        "lexical_score": 0.5142857142857142,
+        "cosine_score": 0.6423589273625158,
+        "rank_score": 0.6677325889834861,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "capacity",
+              "value": "2000 ml",
+              "unit": "ml",
+              "source": "product_name[9:12]",
+              "rule": "decimal_units"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2x",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:4",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:16",
+        "lexical_score": 0.30000000000000004,
+        "cosine_score": 0.41574851006019387,
+        "rank_score": 0.5039371275150485,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:4",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:15",
+        "lexical_score": 0.34782608695652173,
+        "cosine_score": 0.20892702537020955,
+        "rank_score": 0.47614479982081326,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:4",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:20",
+        "lexical_score": 0.33333333333333337,
+        "cosine_score": 0.1625760370303324,
+        "rank_score": 0.4573106759242498,
+        "lexical_top10": true,
+        "semantic_top10": false,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:5",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:12",
+        "lexical_score": 0.48484848484848486,
+        "cosine_score": 0.7912768535740763,
+        "rank_score": 0.6902434558177615,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:5",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:2",
+        "lexical_score": 0.4705882352941176,
+        "cosine_score": 0.7734731989195942,
+        "rank_score": 0.6786624173769573,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2x",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:5",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:22",
+        "lexical_score": 0.4285714285714286,
+        "cosine_score": 0.5801308984639577,
+        "rank_score": 0.6093184389017037,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "capacity",
+              "value": "2000 ml",
+              "unit": "ml",
+              "source": "product_name[0:3]",
+              "rule": "decimal_units"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:6",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:24",
+        "lexical_score": 0.5405405405405406,
+        "cosine_score": 0.694590885303094,
+        "rank_score": 0.6939179915960438,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[18:25]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:6",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:11",
+        "lexical_score": 0.4324324324324324,
+        "cosine_score": 0.617210442260318,
+        "rank_score": 0.6205188267812957,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[18:25]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:6",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:3",
+        "lexical_score": 0.4242424242424242,
+        "cosine_score": 0.4459903676034828,
+        "rank_score": 0.5736188040220829,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[18:25]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:8",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:19",
+        "lexical_score": 0.41666666666666663,
+        "cosine_score": 0.49862415115446557,
+        "rank_score": 0.5829893711219497,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:8",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:20",
+        "lexical_score": 0.4761904761904761,
+        "cosine_score": 0.2504408344415289,
+        "rank_score": 0.5507054467056203,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:8",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:15",
+        "lexical_score": 0.3902439024390244,
+        "cosine_score": 0.2259424985186016,
+        "rank_score": 0.5016075758491626,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:9",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:10",
+        "lexical_score": 0.3448275862068966,
+        "cosine_score": 0.5593950151133985,
+        "rank_score": 0.5622625468817979,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "a7",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "a7",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:9",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:14",
+        "lexical_score": 0.33333333333333337,
+        "cosine_score": 0.5532015994045556,
+        "rank_score": 0.5549670665178056,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "a7",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "a7x",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:9",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:3",
+        "lexical_score": 0.4,
+        "cosine_score": 0.3382430596587217,
+        "rank_score": 0.5345607649146804,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "a7",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "8",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:10",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:13",
+        "lexical_score": 0.34782608695652173,
+        "cosine_score": 0.8794474700378068,
+        "rank_score": 0.6437749109877126,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "m4",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "m4",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:10",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:6",
+        "lexical_score": 0.33333333333333337,
+        "cosine_score": 0.8504295275186302,
+        "rank_score": 0.6292740485463242,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "m4",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "m4x",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:10",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:5",
+        "lexical_score": 0.3703703703703704,
+        "cosine_score": 0.38213679868987577,
+        "rank_score": 0.5307193848576541,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "m4",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:12",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:8",
+        "lexical_score": 0.9032258064516128,
+        "cosine_score": 0.8504128985164172,
+        "rank_score": 0.9142161278549107,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "capacity",
+              "value": "1000 GB",
+              "unit": "GB",
+              "source": "product_name[9:13]",
+              "rule": "decimal_units"
+            }
+          ],
+          [
+            {
+              "attribute": "capacity",
+              "value": "1000 GB",
+              "unit": "GB",
+              "source": "product_name[0:7]",
+              "rule": "decimal_units"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:12",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:14",
+        "lexical_score": 0.33333333333333337,
+        "cosine_score": 0.28908364973504663,
+        "rank_score": 0.48893757910042834,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "capacity",
+              "value": "1000 GB",
+              "unit": "GB",
+              "source": "product_name[9:13]",
+              "rule": "decimal_units"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "a7x",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:12",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:7",
+        "lexical_score": 0.3529411764705882,
+        "cosine_score": 0.23899506410114268,
+        "rank_score": 0.4862193542605798,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "capacity",
+              "value": "1000 GB",
+              "unit": "GB",
+              "source": "product_name[9:13]",
+              "rule": "decimal_units"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:13",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:23",
+        "lexical_score": 0.375,
+        "cosine_score": 0.48058675921033445,
+        "rank_score": 0.5576466898025836,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:13",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:4",
+        "lexical_score": 0.36363636363636365,
+        "cosine_score": 0.4743241365255426,
+        "rank_score": 0.5503992159495674,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "c2x",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:13",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:20",
+        "lexical_score": 0.3529411764705882,
+        "cosine_score": 0.20993438072317586,
+        "rank_score": 0.4789541834160881,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "model",
+              "value": "c2",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ],
+          []
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:14",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:5",
+        "lexical_score": 0.4705882352941176,
+        "cosine_score": 0.5384251219767607,
+        "rank_score": 0.619900398141249,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 1,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[19:26]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:14",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:7",
+        "lexical_score": 0.3157894736842105,
+        "cosine_score": 0.4149051502090694,
+        "rank_score": 0.5116210243943726,
+        "lexical_top10": true,
+        "semantic_top10": true,
+        "shown_rank": 2,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[19:26]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[0:9]",
+              "rule": "contextual_pack"
+            }
+          ]
+        ],
+        "conflicts": []
+      },
+      {
+        "internal_id": "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:14",
+        "supplier_id": "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:13",
+        "lexical_score": 0.2666666666666667,
+        "cosine_score": 0.49185062074775004,
+        "rank_score": 0.5062959885202709,
+        "lexical_top10": false,
+        "semantic_top10": true,
+        "shown_rank": 3,
+        "identity_gate": "eligible",
+        "attribute_evidence": [
+          [
+            {
+              "attribute": "pack_quantity",
+              "value": "4",
+              "unit": "items",
+              "source": "product_name[19:26]",
+              "rule": "contextual_pack"
+            }
+          ],
+          [
+            {
+              "attribute": "model",
+              "value": "m4",
+              "unit": "",
+              "source": "model",
+              "rule": "mapped"
+            }
+          ]
+        ],
+        "conflicts": []
+      }
+    ]
+  },
+  "hybrid_added": [
+    [
+      "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:10",
+      "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:13"
+    ],
+    [
+      "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:2",
+      "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:7"
+    ],
+    [
+      "internal:8bd149359c65a0f917c38654adddacf374b75614dbe959233a96dd0969873087:csv:9",
+      "supplier:ed3cc3d2fb3c55aefff27e486ac4a7e2a6d0569179072fd4a15e2a238fd5032a:csv:10"
+    ]
+  ],
+  "hybrid_lost": [],
+  "packages": {
+    "numpy": "2.5.5",
+    "RapidFuzz": "3.14.3",
+    "sentence-transformers": "5.2.0",
+    "torch": "2.9.1"
+  },
+  "peak_process_rss_bytes": 792600576
+}

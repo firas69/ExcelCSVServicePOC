@@ -1,0 +1,49 @@
+{
+  "cross_id_denominator": 35,
+  "hard_negative_denominator": 33,
+  "pool_sizes": [
+    36,
+    71
+  ],
+  "added_true_pairs": [
+    [
+      "internal:a3a544778f48eb5c6663657e3aeaec1a67d8c9eee14bdf63e39d945e53c96ca9:csv:12",
+      "supplier:c3aa04361c7a7049ee3b710e24899500de221ecbcd8572fd17a7e0975d5ecb2e:csv:52"
+    ],
+    [
+      "internal:a3a544778f48eb5c6663657e3aeaec1a67d8c9eee14bdf63e39d945e53c96ca9:csv:20",
+      "supplier:c3aa04361c7a7049ee3b710e24899500de221ecbcd8572fd17a7e0975d5ecb2e:csv:67"
+    ],
+    [
+      "internal:a3a544778f48eb5c6663657e3aeaec1a67d8c9eee14bdf63e39d945e53c96ca9:csv:21",
+      "supplier:c3aa04361c7a7049ee3b710e24899500de221ecbcd8572fd17a7e0975d5ecb2e:csv:46"
+    ],
+    [
+      "internal:a3a544778f48eb5c6663657e3aeaec1a67d8c9eee14bdf63e39d945e53c96ca9:csv:26",
+      "supplier:c3aa04361c7a7049ee3b710e24899500de221ecbcd8572fd17a7e0975d5ecb2e:csv:27"
+    ],
+    [
+      "internal:a3a544778f48eb5c6663657e3aeaec1a67d8c9eee14bdf63e39d945e53c96ca9:csv:28",
+      "supplier:c3aa04361c7a7049ee3b710e24899500de221ecbcd8572fd17a7e0975d5ecb2e:csv:7"
+    ],
+    [
+      "internal:a3a544778f48eb5c6663657e3aeaec1a67d8c9eee14bdf63e39d945e53c96ca9:csv:35",
+      "supplier:c3aa04361c7a7049ee3b710e24899500de221ecbcd8572fd17a7e0975d5ecb2e:csv:70"
+    ],
+    [
+      "internal:a3a544778f48eb5c6663657e3aeaec1a67d8c9eee14bdf63e39d945e53c96ca9:csv:36",
+      "supplier:c3aa04361c7a7049ee3b710e24899500de221ecbcd8572fd17a7e0975d5ecb2e:csv:69"
+    ],
+    [
+      "internal:a3a544778f48eb5c6663657e3aeaec1a67d8c9eee14bdf63e39d945e53c96ca9:csv:4",
+      "supplier:c3aa04361c7a7049ee3b710e24899500de221ecbcd8572fd17a7e0975d5ecb2e:csv:29"
+    ]
+  ],
+  "lost_true_pairs": [],
+  "ai_value_gate_passed": true,
+  "hard_conflict_acceptance_attempts_rejected": 17,
+  "peak_process_rss_bytes": 798490624
+}
+lexical {'true_hits': 21, 'proposals': 108, 'labeled_negative_proposals': 6, 'seconds': 0.005606899969279766}
+hybrid_cold {'true_hits': 29, 'proposals': 108, 'labeled_negative_proposals': 8, 'seconds': 12.734064800082706}
+hybrid_cached {'true_hits': 29, 'proposals': 108, 'labeled_negative_proposals': 8, 'seconds': 0.014445300097577274}

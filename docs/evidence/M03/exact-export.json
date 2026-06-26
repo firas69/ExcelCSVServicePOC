@@ -1,0 +1,109 @@
+{
+  "run_id": "372e5d7bb6cc43428509410895d5c00d",
+  "digest": "a1ad2f21463dc12106a3acc347ca363a0c0257fad4d85ef8fc1932aca1cbedde",
+  "revision": 33,
+  "facts": {
+    "internal.total": 43,
+    "internal.approved_identity": 33,
+    "internal.invalid": 4,
+    "internal.pending_review": 0,
+    "internal.unpaired_in_run": 6,
+    "supplier.total": 43,
+    "supplier.approved_identity": 33,
+    "supplier.invalid": 3,
+    "supplier.pending_review": 0,
+    "supplier.unpaired_in_run": 7,
+    "identity.approved": 33,
+    "finance.priced": 33,
+    "finance.unpriced": 0,
+    "risk.flagged": 14,
+    "audit.events": 33
+  },
+  "sheets": {
+    "Summary": 37,
+    "Approved Matches": 33,
+    "Open Items": 20,
+    "Audit Trail": 33
+  },
+  "duplicate_priced": 0,
+  "duplicate_rows": [
+    {
+      "side": "internal",
+      "position": 20,
+      "disposition": "invalid",
+      "issue": "duplicate_sku"
+    },
+    {
+      "side": "internal",
+      "position": 21,
+      "disposition": "invalid",
+      "issue": "duplicate_sku"
+    },
+    {
+      "side": "supplier",
+      "position": 18,
+      "disposition": "invalid",
+      "issue": "duplicate_sku"
+    },
+    {
+      "side": "supplier",
+      "position": 19,
+      "disposition": "invalid",
+      "issue": "duplicate_sku"
+    }
+  ],
+  "first_pair": [
+    "internal:397304b8309288781af40fa6eacb3cdaf8791de636af5fd07e3af44c81a1cdc9:csv:1",
+    "supplier:e0c51d5e72b3586c0f2ad522e1152968c998d1a8ff64510a5f71625a82e0d7ca:csv:1",
+    "SKU-1001",
+    "SKU-1001",
+    "Wireless Mouse"
+  ],
+  "first_pair_cells": {
+    "J2": {
+      "value": "USD",
+      "type": "s",
+      "format": "General"
+    },
+    "K2": {
+      "value": 12.5,
+      "type": "n",
+      "format": "\"USD\" #,##0.00"
+    },
+    "L2": {
+      "value": 13.25,
+      "type": "n",
+      "format": "\"USD\" #,##0.00"
+    },
+    "M2": {
+      "value": 24.99,
+      "type": "n",
+      "format": "\"USD\" #,##0.00"
+    },
+    "N2": {
+      "value": 0.75,
+      "type": "n",
+      "format": "\"USD\" #,##0.00"
+    },
+    "O2": {
+      "value": 0.06,
+      "type": "n",
+      "format": "0.0%"
+    },
+    "P2": {
+      "value": 0.5,
+      "type": "n",
+      "format": "0.0%"
+    },
+    "Q2": {
+      "value": 0.47,
+      "type": "n",
+      "format": "0.0%"
+    },
+    "R2": {
+      "value": 3,
+      "type": "n",
+      "format": "0.0\" pp\""
+    }
+  }
+}

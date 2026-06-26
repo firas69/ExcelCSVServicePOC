@@ -1,0 +1,39 @@
+{
+  "sku": "SKU-1020",
+  "internal_csv_ordinals": [
+    20,
+    21
+  ],
+  "supplier_csv_ordinals": [
+    18,
+    19
+  ],
+  "sheets": [
+    "Summary",
+    "Matched Products",
+    "Missing From Supplier",
+    "New Supplier Products",
+    "Review Required"
+  ],
+  "summary": {
+    "Total current catalog products": 43,
+    "Total supplier rows": 43,
+    "Matched products": 37,
+    "Missing from supplier": 4,
+    "New supplier products": 4,
+    "Cost increased": 22,
+    "Cost decreased": 13,
+    "Low margin products": 1,
+    "Large cost increase products": 9,
+    "Long lead time products": 11,
+    "Invalid rows": 5,
+    "Review required": 49
+  },
+  "duplicate_output": [
+    {
+      "new_margin_cell": "K19",
+      "raw_ratio": 0.5458044649730561,
+      "format": "0.0%"
+    }
+  ]
+}
