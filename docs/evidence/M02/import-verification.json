@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-09",
+  "environment": "Windows x64, CPython 3.13.7, M01 environment plus defusedxml 0.7.1",
+  "prior_suite": {"passed": 12, "seconds": 1.50},
+  "import_tests": {"passed": 34, "seconds": 1.91},
+  "full_suite": {"passed": 46, "seconds": 2.32},
+  "pip_check": "No broken requirements found.",
+  "shape_trial": [
+    {"format": "csv", "input_bytes": 223325, "rows": 2000, "columns": 50, "last_position": 2000, "load_and_map_seconds": 0.063},
+    {"format": "xlsx", "input_bytes": 248352, "rows": 2000, "columns": 50, "last_position": 2001, "load_and_map_seconds": 2.054}
+  ],
+  "app_smoke": {
+    "method": "Streamlit AppTest with current_catalog.xlsx and supplier_price_update.csv, Generate Report",
+    "exceptions": 0, "errors": 0, "download_controls": 1,
+    "matched": 37, "review_required": 49, "low_margin": 1, "invalid_rows": 5
+  }
+}

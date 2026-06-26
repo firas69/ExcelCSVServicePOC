@@ -1,0 +1,151 @@
+{
+  "kind": "scripted fixture demonstration; actions do not measure human accuracy or workload",
+  "source_counts": {
+    "internal": 40,
+    "supplier": 74
+  },
+  "catalog_worksheet_row": 13,
+  "supplier_csv_record": 52,
+  "candidate": {
+    "internal_id": "internal:ff1ec30fd198840a0ea0271032bf3af6e355fe7f8bb16f39cf6987eb4be90304:Catalog:13",
+    "supplier_id": "supplier:c3aa04361c7a7049ee3b710e24899500de221ecbcd8572fd17a7e0975d5ecb2e:csv:52",
+    "lexical_score": 0.33333333333333337,
+    "cosine_score": 0.7396787313123565,
+    "rank_score": 0.6015863494947558,
+    "lexical_top10": false,
+    "semantic_top10": true,
+    "shown_rank": 2,
+    "identity_gate": "eligible",
+    "attribute_evidence": [
+      [
+        {
+          "attribute": "pack_quantity",
+          "value": "4",
+          "unit": "items",
+          "source": "product_name[16:23]",
+          "rule": "contextual_pack"
+        }
+      ],
+      [
+        {
+          "attribute": "pack_quantity",
+          "value": "4",
+          "unit": "items",
+          "source": "product_name[0:9]",
+          "rule": "contextual_pack"
+        }
+      ]
+    ],
+    "conflicts": []
+  },
+  "independently_reviewed_label": {
+    "case": "cross_id",
+    "family": "tray",
+    "finance_eligible": true,
+    "identity_label": "equivalent",
+    "internal_id": "internal:a3a544778f48eb5c6663657e3aeaec1a67d8c9eee14bdf63e39d945e53c96ca9:csv:12",
+    "reason": "Equivalent product, pack of 4",
+    "supplier_id": "supplier:c3aa04361c7a7049ee3b710e24899500de221ecbcd8572fd17a7e0975d5ecb2e:csv:52"
+  },
+  "blocked_candidate": {
+    "internal_id": "internal:ff1ec30fd198840a0ea0271032bf3af6e355fe7f8bb16f39cf6987eb4be90304:Catalog:6",
+    "supplier_id": "supplier:c3aa04361c7a7049ee3b710e24899500de221ecbcd8572fd17a7e0975d5ecb2e:csv:49",
+    "lexical_score": 0.6060606060606061,
+    "cosine_score": 0.25894940253233356,
+    "rank_score": 0.6177676536633865,
+    "lexical_top10": true,
+    "semantic_top10": false,
+    "shown_rank": 1,
+    "identity_gate": "blocked",
+    "attribute_evidence": [
+      [
+        {
+          "attribute": "pack_quantity",
+          "value": "4",
+          "unit": "items",
+          "source": "product_name[15:22]",
+          "rule": "contextual_pack"
+        }
+      ],
+      [
+        {
+          "attribute": "pack_quantity",
+          "value": "8",
+          "unit": "items",
+          "source": "product_name[0:9]",
+          "rule": "contextual_pack"
+        }
+      ]
+    ],
+    "conflicts": [
+      "conflicting_pack_quantity"
+    ]
+  },
+  "approved_pairs": 2,
+  "priced_pairs": 2,
+  "stale_snapshot_rejected": true,
+  "snapshot_digest": "350d279730f9d003d7d862884db2554f004f155a854116263d3bcb3232a34758",
+  "workbook_sha256": "b35fbdf347bcc0699334b2f21c939946093b233c201bb45e08a51e3484c231f4",
+  "workbook_pair_trace": [
+    {
+      "Catalog row ID": "internal:ff1ec30fd198840a0ea0271032bf3af6e355fe7f8bb16f39cf6987eb4be90304:Catalog:13",
+      "Supplier row ID": "supplier:c3aa04361c7a7049ee3b710e24899500de221ecbcd8572fd17a7e0975d5ecb2e:csv:52",
+      "Catalog SKU": "631042",
+      "Supplier SKU": "136420",
+      "Catalog product": "Bac \u00e0 courrier, 4 units",
+      "Supplier product": "Pack of 4 Letter tray",
+      "Method": "accept",
+      "Finance eligible": true,
+      "Basis issues": null,
+      "Currency": "USD",
+      "Old cost": 8,
+      "New cost": 9.5,
+      "Selling price": 15,
+      "Cost difference": 1.5,
+      "Cost change %": 0.188,
+      "Old margin %": 0.467,
+      "New margin %": 0.367,
+      "Deterioration pp": 10,
+      "Lead days": null,
+      "Risk flags": "large_cost_increase",
+      "Note": null,
+      "Decision event": "demo-accept",
+      "Catalog evidence": "pack_quantity=4 (product_name[16:23], contextual_pack) | Unknown: brand, model, capacity, manufacturer_ref, manufacturer_ref_namespace",
+      "Supplier evidence": "pack_quantity=4 (product_name[0:9], contextual_pack) | Unknown: brand, model, capacity, manufacturer_ref, manufacturer_ref_namespace",
+      "Supplier status": null,
+      "Stock quantity": null,
+      "Available quantity": null,
+      "Risk rank": 1
+    },
+    {
+      "Catalog row ID": "internal:ff1ec30fd198840a0ea0271032bf3af6e355fe7f8bb16f39cf6987eb4be90304:Catalog:20",
+      "Supplier row ID": "supplier:c3aa04361c7a7049ee3b710e24899500de221ecbcd8572fd17a7e0975d5ecb2e:csv:26",
+      "Catalog SKU": "NA",
+      "Supplier SKU": "NA",
+      "Catalog product": "Encre 0.5 L",
+      "Supplier product": "Ink 500 ml",
+      "Method": "auto_exact",
+      "Finance eligible": true,
+      "Basis issues": null,
+      "Currency": "USD",
+      "Old cost": 8,
+      "New cost": 8,
+      "Selling price": 15,
+      "Cost difference": 0,
+      "Cost change %": 0,
+      "Old margin %": 0.467,
+      "New margin %": 0.467,
+      "Deterioration pp": 0,
+      "Lead days": null,
+      "Risk flags": null,
+      "Note": null,
+      "Decision event": "2d8f07527bed4020b138f9372de3953b",
+      "Catalog evidence": "capacity=500 ml (product_name[6:11], decimal_units) | Unknown: brand, model, pack_quantity, manufacturer_ref, manufacturer_ref_namespace",
+      "Supplier evidence": "capacity=500 ml (product_name[4:10], decimal_units) | Unknown: brand, model, pack_quantity, manufacturer_ref, manufacturer_ref_namespace",
+      "Supplier status": null,
+      "Stock quantity": null,
+      "Available quantity": null,
+      "Risk rank": null
+    }
+  ]
+}

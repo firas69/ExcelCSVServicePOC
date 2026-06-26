@@ -1,0 +1,47 @@
+{
+  "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "device": "cpu",
+  "offline": true,
+  "python": "3.13.7",
+  "cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "packages": {
+    "sentence-transformers": "5.2.0",
+    "torch": "2.9.1",
+    "numpy": "2.5.5",
+    "psutil": "7.2.2",
+    "RapidFuzz": "3.14.3"
+  },
+  "texts": [
+    "Bicycle bell",
+    "Sonnette de v\u00e9lo",
+    "Rain jacket"
+  ],
+  "shape": [
+    3,
+    384
+  ],
+  "cosines_to_first": [
+    1.0,
+    0.7631656527519226,
+    0.1875603199005127
+  ],
+  "import_and_load_seconds": 10.426850599935278,
+  "first_encode_seconds": 0.2116130000213161,
+  "warm_encode_seconds": 0.020280999946407974,
+  "peak_process_rss_bytes": 790982656,
+  "cpu_threads": 4,
+  "batch_size": 32,
+  "cap_matrix_shape": [
+    500,
+    500
+  ],
+  "cap_encode_and_cosine_seconds": 3.4200816999655217,
+  "missing_weights_exception": "OSError",
+  "trial_mode_on_missing_weights": "lexical_fallback",
+  "fallback_token_sort_scores_0_to_100": [
+    21.42857142857143,
+    26.086956521739136
+  ],
+  "date": "2026-12-09"
+}

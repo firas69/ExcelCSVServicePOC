@@ -1,0 +1,25 @@
+{
+  "download_sha256": "fe55ce6cf6bace5dde13c159bd391b616e36ea90d74da09f68a9a7dae9fcad13",
+  "sheets": [
+    "Summary",
+    "Approved Matches",
+    "Open Items",
+    "Audit Trail"
+  ],
+  "approved_pairs": 33,
+  "invalid_duplicate_rows": 4,
+  "formula_cells": 0,
+  "hyperlink_cells": 0,
+  "source": "M05 native Edge browser download",
+  "test_date": "2026-12-10",
+  "documented_date": "2026-12-11",
+  "regression_tests": 96,
+  "regression_seconds": 21.62,
+  "browser": "Microsoft Edge, native Windows controls",
+  "browser_mode": "hybrid",
+  "old_margin_threshold": 20,
+  "changed_margin_threshold": 46,
+  "stale_download_removed": true,
+  "browser_regeneration": "not observed; verified by AppTest",
+  "numeric_finance_cells_verified": true
+}

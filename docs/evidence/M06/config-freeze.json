@@ -1,0 +1,91 @@
+{
+  "frozen_at_utc": "2026-12-11T03:00:34.245200+00:00",
+  "purpose": "Configuration frozen before held-out scoring",
+  "configuration": {
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "normalizer": "identity-text-v1",
+    "match": {
+      "search_depth": 10,
+      "display_depth": 3,
+      "blocked_depth": 2,
+      "ambiguity_gap": 0.05,
+      "max_pool": 500
+    },
+    "rank_weights": [
+      0.5,
+      0.5
+    ],
+    "batch_size": 32,
+    "cpu_threads": 4,
+    "max_tokens": 128,
+    "dimensions": 384,
+    "mappings": {
+      "internal": {
+        "R\u00e9f\u00e9rence": "sku",
+        "D\u00e9signation": "product_name",
+        "Co\u00fbt actuel": "old_cost",
+        "Prix de vente": "selling_price",
+        "Devise": "currency",
+        "Unit\u00e9 de prix": "price_unit",
+        "Mod\u00e8le": "model"
+      },
+      "supplier": {
+        "Item code": "sku",
+        "Description": "product_name",
+        "Quoted cost": "new_cost",
+        "Currency": "currency",
+        "Quote unit": "price_unit",
+        "Model": "model"
+      }
+    },
+    "namespace": "shared",
+    "declaration": {
+      "currency": "USD",
+      "tax_basis": "exclusive",
+      "price_unit": "each"
+    },
+    "thresholds": {
+      "low_margin": "0.20",
+      "large_cost_increase": "0.15",
+      "long_lead_time": 14
+    },
+    "source_sha256": {
+      "src/__init__.py": "7ea2c6e186acbbd34a3a06ca78417862e3be35bc003484de5dbb6fc36a66b966",
+      "src/attributes.py": "ff349d81c48122a6dcef7d2d79a055fd8fc4278c876aca0df5670e554e4ccffe",
+      "src/calculations.py": "f5529c644f533033474fcd26fd084ab282b96f68343eb8734caa929759aa1ac9",
+      "src/candidate_retrieval.py": "35f0c52f5297b3be204b7fa9b9c731b04de34cf394516ce3b52f02ce2a991071",
+      "src/cleaner.py": "07e4fa52937dc2c2e3e20090dd68536636effb7c6348fb0fd9a9013199aea89b",
+      "src/column_mapper.py": "669b518662cf2c51f36c6783d469e1e736e126d1743e63328380aa827a929ec9",
+      "src/config.py": "1037530220acadc089ab046167e84b7bc52fceb81f6c7ab46bbf5fc85c7c2a48",
+      "src/demo_data.py": "db0edaa2d5d170d439bf8a10ed616914af348f381b0fcc7b132a6e4286938608",
+      "src/loader.py": "d50439e931eb11215a390fe5e0ddf1488093012c22400ee71aef01dc95f58cce",
+      "src/matcher.py": "a40b7e23356b9e664f217a6437b195fddf5642f6aefcf4ec1aa34c30528bd809",
+      "src/models.py": "1c9e99e17d92f100ae3bd5f56794829e0e8238df48dfb0c0e18b7eab74d6e289",
+      "src/reconciliation.py": "b0b4ae844d7054b57db8fbd58ae094cd7027fe663b50c7c203bc7d23098fc52e",
+      "src/report_generator.py": "12bf831e73fd47172483858970593723de4a90ec41513282f614bff2cacf9cb6",
+      "src/sample_data_generator.py": "0e865a64b02cddfd9565cb6981c477f5412971da49e17abee893a725f2f22289",
+      "src/summary.py": "f51ae94f2b92feffd24227ca001433fb0eb09698825b628e894dbaf5e721c530",
+      "src/utils.py": "e0b59a34ca3066229c834fb38fdd1917c7dec45e1e7aa297af0a7bdbc1ce013f",
+      "src/validator.py": "eebb5a0e84457c64bf3782916d922908712fa847a912a9bb7cc5de454f5a457c",
+      "src/xlsx_reader.py": "b60191cf123bf41d63dbdaa6aadf41647c7836c0ebaa9a9d7d31c080a06d3adb",
+      "app.py": "6c5f574a29531e590567930c41a955a865e88badcc7ba7b3887e875119c5fca4",
+      "requirements.txt": "c2584ef051df28c9c1bbfaa25fbd50041430ff3688e3fb00747740232d25cfe3",
+      "requirements-ai.txt": "2a34ecce1c4053bc7101f18337a82db72de16273965c9d6ac186003f6c036064",
+      "scripts/evaluate.py": "7b6a3522707798e928615d67d31f466aec9c283802c9f2920b5f70a3fba7d689"
+    },
+    "model_file_sha256": {
+      "1_Pooling/config.json": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+      "config.json": "6300193cb75e01cf80c96decef7187dfb33094d97cc1490b7ead6ff134476e4e",
+      "config_sentence_transformers.json": "b8c64b5cece00d8424b4896ea75b512b6008576088497609dfeb6bd63e6d36b8",
+      "model.safetensors": "eaa086f0ffee582aeb45b36e34cdd1fe2d6de2bef61f8a559a1bbc9bd955917b",
+      "modules.json": "8f4b264b80206c830bebbdcae377e137925650a433b689343a63bdc9b3145460",
+      "README.md": "1e98ea05b0de579fcaad3d625b62ea55647142ed674d5f5ebf1440e4bbbb6f23",
+      "sentence_bert_config.json": "70f4448f31320443fe3557cacea5abf2dcc4915dda8c80646bec9f3bb0aa5a1f",
+      "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "special_tokens_map.json": "378eb3bf733eb16e65792d7e3fda5b8a4631387ca04d2015199c4d4f22ae554d",
+      "tokenizer.json": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8",
+      "tokenizer_config.json": "5036ea374ffedd706e3bef33e2e0d6953cb868ef8a490e76e32ba0faa37a6b9b"
+    }
+  }
+}
