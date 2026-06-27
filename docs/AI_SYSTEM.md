@@ -8,6 +8,8 @@ Cosine measures directional similarity. Two product names can be near each other
 
 ## M04 implemented retrieval
 
+For a candidate in the hybrid pool, the score is `0.5*lexical + 0.25*(cosine+1)`. Lexical similarity spans 0 to 1. Cosine similarity spans −1 to 1, so the addition and scaling give each method a maximum contribution of 0.5. Holding the other input fixed, a 0.10 increase in lexical adds 0.05 to the score. A 0.10 increase in raw cosine adds 0.025. Equal numerical changes in lexical therefore move the score twice as much as equal changes in raw cosine. The score orders suggestions. A capacity conflict still blocks the pair.
+
 The service now performs independent top-ten lexical/cosine retrieval, fixed hybrid reranking, three eligible proposals, two blocked evidence rows and run-wide fallback. Vectors are session-local and revision-bound proposal installation protects concurrent decisions. The CPU encoder operates offline from the verified M01 directory. Read the [M04 guide](M04_CANDIDATE_RETRIEVAL.md) for interfaces, normalization, mathematics, failure behavior and development evidence.
 
 ## M05 review integration

@@ -43,7 +43,7 @@ def generate(at):
 
 def test_review_reject_refill_alternative_undo_and_download():
     at = start()
-    assert any("Lexical fallback" in w.value for w in at.warning)
+    assert any("wording only" in w.value for w in at.warning)
     assert len([w for w in at.button if w.label == "Accept"]) == 3
     assert all(w.disabled for w in at.button if w.label == "Accept")
     first = at.session_state["retrieval"]

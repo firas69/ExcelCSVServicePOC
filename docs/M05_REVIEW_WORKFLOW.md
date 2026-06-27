@@ -56,7 +56,7 @@ Run from ExcelCSVServicePOC.
 .\.venv\Scripts\python.exe -B -m streamlit run app.py --server.address 127.0.0.1 --server.port 8501 --browser.gatherUsageStats false
 ~~~
 
-Upload data/sample_inputs/current_catalog.xlsx and supplier_price_update.csv. Inspect both mapping expanders and declare the shared SKU namespace. Confirm mappings and tax-exclusive USD/each pricing. Run reconciliation. Inspect retrieval mode, row counts and blocked evidence. On a cross-ID example, enter a reason, reject one option, choose another and inspect history. Undo the acceptance and verify the row returns to review.
+Upload examples/demo/exact/current_catalog.xlsx and supplier_price_update.csv. Inspect both mapping expanders and declare the shared SKU namespace. Confirm mappings and tax-exclusive USD/each pricing. Run reconciliation. Inspect retrieval mode, row counts and blocked evidence. On a cross-ID example, enter a reason, reject one option, choose another and inspect history. Undo the acceptance and verify the row returns to review.
 
 Generate a report in Results and export. Download and reopen the workbook. Check the four sheets, numeric finance cells and invalid SKU-1020 rows. Change a threshold and verify the download disappears. Regenerate, then change the source mapping and verify that a new run requires confirmation.
 

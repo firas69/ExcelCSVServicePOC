@@ -67,15 +67,27 @@ Peak process working set was 798,892,032 bytes, about 762 MiB. Cold timing inclu
 
 The evaluation tests check partial-label precision accounting, configuration-drift rejection before reading data and independent recomputation of saved hit sets and denominators. Application tests retain the lower-level safety contract. The benchmark evaluator remains bound by its original freeze and was not adjusted in response to held-out outcomes.
 
-## Reproduction
+## Reproduce at eval-baseline
 
-Run the README score command against the saved freeze and local model. Write repeats into a new output directory. The output includes the environment, hashes, full displayed candidates, blocked evidence, per-row proposal counts, exact metrics, added/lost sets and incremental examples. The accompanying evaluation-exact-approved.xlsx contains the one exact approval and open items.
+The exact benchmark is reproducible at tag `eval-baseline` (commit `222ef62`). Main includes newer UI text and example paths. To reproduce in a separate checkout, start at the repository root and run the commands below with CPython 3.13.7. On Windows activate the new environment with `.\.venv\Scripts\Activate.ps1`. On Linux use `source .venv/bin/activate`.
+
+~~~sh
+git worktree add --detach ../supplieriq-benchmark eval-baseline
+cd ../supplieriq-benchmark
+python -m venv .venv
+# Activate this environment using the platform command above.
+python -m pip install -r requirements.txt -r requirements-ai.txt
+python -m scripts.model_trial fetch .venv/model-e8f8c21
+python -m scripts.evaluate score --model-path .venv/model-e8f8c21 --freeze docs/evidence/M06/config-freeze.json --output .venv/reproduced/held-out.json
+~~~
+
+The output includes the source hashes, candidates, per-row counts, hit sets and an exact-match workbook. Timing varies by machine.
 
 For a new pre-evaluation development configuration, use the freeze subcommand with a fresh path. Since this held-out set has now been evaluated, future model/rule tuning belongs on development data and requires a disclosed evaluation protocol and fresh independently reviewed held-out version for a new unbiased claim. Preserve the original result.
 
 ## Demonstration and documentation
 
-The mixed-format assets, scripted report and trace are in evidence/M06/demo. The narrative sequence and actual source-to-cell trace are in DEMONSTRATION.md. The script labels its actions as scripted fixture actions and never adds them to benchmark accuracy. The M05 native browser smoke already exercised uploads, the local encoder, download/reopen and stale-byte removal.
+The mixed-format inputs are in examples/demo/letter-tray. The saved report and trace are in docs/evidence/M06/demo. The narrative sequence and actual source-to-cell trace are in DEMONSTRATION.md. The script labels its actions as scripted fixture actions and never adds them to benchmark accuracy. The M05 native browser smoke already exercised uploads, the local encoder, download/reopen and stale-byte removal.
 
 README and the eight technical guides link the current implementation, history, interfaces, algorithms, limits and commands. Architecture decisions cover local hybrid retrieval, explicit approval and frozen evaluation. The acceptance checklist and environment verification record accompany this report.
 

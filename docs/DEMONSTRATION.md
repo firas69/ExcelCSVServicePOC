@@ -4,7 +4,7 @@ Use only the supplied synthetic files. The P0 deliverable is the reproducible wo
 
 ## Preparation
 
-Install the core/AI requirements and verified local model as described in README. Run scripts.demo with --model-path .venv/model-e8f8c21 to regenerate assets. Start Streamlit. Upload docs/evidence/M06/demo/catalog.xlsx and supplier.csv. They contain 40 catalog and 74 supplier rows, transformed from the sealed held-out sources after evaluation. XLSX provenance uses worksheet rows. The benchmark CSV record 12 becomes worksheet row 13.
+Install the core/AI requirements and verified local model as described in README. Run scripts.demo with --model-path .venv/model-e8f8c21 to regenerate assets. Start Streamlit. Upload examples/demo/letter-tray/catalog.xlsx and supplier.csv. They contain 40 catalog and 74 supplier rows, transformed from the sealed held-out sources after evaluation. XLSX provenance uses worksheet rows. The benchmark CSV record 12 becomes worksheet row 13.
 
 Inspect the French/English mappings. Declare shared SKU namespace, confirm mappings and tax-exclusive USD/each pricing. Here each denotes one complete catalogued product unit, including its pack. The exact stage accepts one identity. Prewarm by opening Review once. Cold inference timing is recorded separately in the release report.
 
@@ -13,7 +13,7 @@ Inspect the French/English mappings. Declare shared SKU namespace, confirm mappi
 | Step | Action | Observable evidence |
 | --- | --- | --- |
 | 1 | Show two formats and mappings. Explain that source coordinates and identifiers are preserved. | 40 catalog and 74 supplier source rows |
-| 2 | Run reconciliation and show Hybrid retrieval. State the held-out comparison separately from this demo. | One exact identity, held-out recall 21/35 lexical and 29/35 hybrid |
+| 2 | Run reconciliation and check that suggestions use wording and the local language model. State the held-out comparison separately from this demo. | One exact identity, held-out recall 21/35 lexical and 29/35 hybrid |
 | 3 | Select catalog worksheet row 13, Bac à courrier, 4 units. Inspect supplier record 52, Pack of 4 Letter tray. | Hybrid rank 2, semantic top-ten true, lexical top-ten false |
 | 4 | Open a blocked near-match and show the conflict reason. Return to the letter tray, inspect both pack quantities and enter an acceptance reason. | Blocked evidence has no Accept action. The compatible option requires a reason |
 | 5 | Accept the tray, open Results and export, generate the workbook. | Two approved/priced pairs and deterministic finance statements |

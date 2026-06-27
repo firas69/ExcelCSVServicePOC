@@ -17,6 +17,13 @@ from src.reconciliation import ReviewAction, apply_decision, freeze_approved, re
 from src.report_generator import RATIOS, generate_price_comparison_report
 
 STAGES = ("Upload and map", "Review", "Results and export")
+CONFLICT_MESSAGES = {
+    "conflicting_capacity": "The catalog and supplier list different capacities.",
+    "conflicting_pack_quantity": "The packs contain different quantities.",
+    "conflicting_brand": "The brands differ.",
+    "conflicting_model": "The model numbers differ.",
+    "conflicting_manufacturer_ref": "The manufacturer references differ.",
+}
 
 
 def _reset_run():
@@ -61,14 +68,19 @@ def _decide(request):
     try:
         apply_decision(st.session_state.ledger, request)
     except ValueError as error:
-        st.session_state.decision_error = str(error)
+        message = str(error)
+        if message == "Run or ledger revision is stale.":
+            message = "This choice is stale. Review the current suggestions and try again."
+        st.session_state.decision_error = " ".join(
+            CONFLICT_MESSAGES.get(part, part) for part in message.split(", ")
+        ) if message.startswith("conflicting_") else message
     st.session_state.pop("retrieval", None)
 
 
 def _product_evidence(product, side):
     st.text(f"{side} row {product.row.source.position} · SKU {product.row.fields.get('sku') or '(missing)'}")
     st.text(str(product.row.fields["product_name"]))
-    with st.expander(f"{side} source and attribute evidence"):
+    with st.expander("Technical details"):
         st.json(dict(product.row.fields))
         table = next(t for t in st.session_state.ledger.tables if t.side == side.lower())
         st.dataframe([{"Source column": header, "Original value": str(cell.value), "Cell type": cell.kind}
@@ -95,14 +107,14 @@ def _review(ledger):
                 st.error(str(error))
                 return
     if result.mode == "hybrid":
-        st.success("Hybrid retrieval")
+        st.success("Suggestions use wording and the local language model.")
     else:
-        st.warning(f"Lexical fallback · {result.degraded_reason}")
+        st.warning("Suggestions use wording only. The local language model is off or unavailable.")
     st.caption("Scores rank suggestions. Inspect source evidence and model, capacity and pack differences before accepting.")
     st.caption("Translated descriptions can have different inferred families. Model differences may require your judgment.")
     revision, dispositions, history, active = ledger.review_state()
     cols = st.columns(3)
-    cols[0].metric("Approved identities", sum(dispositions[k] == "approved_identity" for k in ledger.internal))
+    cols[0].metric("Approved matches", sum(dispositions[k] == "approved_identity" for k in ledger.internal))
     cols[1].metric("Proposed pairs", sum(len(group) for group in result.candidates_by_internal_id.values()))
     cols[2].metric("Invalid source rows", sum(v == "invalid" for v in dispositions.values()))
     ids = list(result.candidates_by_internal_id)
@@ -131,7 +143,8 @@ def _review(ledger):
                                   on_click=_decide, args=(request,))
         for candidate in result.blocked_evidence_by_internal_id[iid]:
             with st.expander(f"Blocked supplier row {ledger.supplier[candidate.supplier_id].row.source.position}"):
-                st.error(", ".join(candidate.conflicts))
+                st.error(" ".join(CONFLICT_MESSAGES[code] for code in candidate.conflicts))
+                st.caption(f"Catalog product: {ledger.internal[iid].row.fields['product_name']}")
                 _product_evidence(ledger.supplier[candidate.supplier_id], "Supplier")
                 st.text(f"Rank score {candidate.rank_score:.3f} · lexical {candidate.lexical_score:.3f}")
     else:
@@ -139,11 +152,11 @@ def _review(ledger):
     with st.expander("Decision history and undo"):
         st.dataframe([{"Action": e.request.action, "Internal row": ledger.internal[e.request.internal_id].row.source.position,
                        "Supplier row": ledger.supplier[e.request.supplier_id].row.source.position,
-                       "Reason": e.request.reason, "Revision": e.new_revision, "Time UTC": e.timestamp_utc}
+                       "Reason": e.request.reason, "Change number": e.new_revision, "Time UTC": e.timestamp_utc}
                       for e in history], hide_index=True)
         if active:
             event_id = st.selectbox("Decision to undo", [e.request.event_id for e in active],
-                                    format_func=lambda key: next(f"{e.request.action} · catalog row {ledger.internal[e.request.internal_id].row.source.position} · revision {e.new_revision}" for e in active if e.request.event_id == key),
+                                    format_func=lambda key: next(f"{e.request.action} · catalog row {ledger.internal[e.request.internal_id].row.source.position} · change {e.new_revision}" for e in active if e.request.event_id == key),
                                     key=f"undo-event-{ledger.run_id}-{revision}")
             target = next(e for e in active if e.request.event_id == event_id)
             reason = st.text_input("Undo reason", key=f"undo-reason-{ledger.run_id}-{revision}", max_chars=4096)
@@ -155,11 +168,13 @@ def _review(ledger):
 
 def _dispositions(ledger):
     _, dispositions, _, _ = ledger.review_state()
-    with st.expander("Source row dispositions"):
+    labels = {"approved_identity": "Approved match", "pending_review": "Awaiting review",
+              "unpaired_in_run": "No match", "invalid": "Needs correction"}
+    with st.expander("Status of each source row"):
         for side, products in (("Internal", ledger.internal), ("Supplier", ledger.supplier)):
             st.text(f"{side} · {len(products)} source rows")
             st.dataframe([{"Row": p.row.source.position, "Product": p.row.fields["product_name"],
-                           "Disposition": dispositions[key], "Issues": ", ".join(p.issues)}
+                           "Status": labels[dispositions[key]], "Issues": ", ".join(p.issues).replace("_", " ")}
                           for key, p in products.items()], hide_index=True)
 
 
@@ -172,18 +187,18 @@ def _results(snapshot):
         st.session_state.report = cached
     _dispositions(snapshot.owner)
     if not snapshot.financially_eligible_pairs:
-        st.info("No financially eligible approved pairs. Review identities and the declared pricing basis.")
+        st.info("No approved matches have comparable prices yet. Check the matches, currency and price unit.")
     if cached is None:
         st.info("Generate a workbook from the current approvals and pricing settings.")
         return
     _, report, payload = cached
     counts = {f.fact_id: f.value for f in report.facts}
-    for col, label, key in zip(st.columns(3), ("Approved identities", "Financially eligible", "Flagged pairs"),
+    for col, label, key in zip(st.columns(3), ("Approved matches", "Comparable prices", "Flagged pairs"),
                                ("identity.approved", "finance.priced", "risk.flagged")):
         col.metric(label, counts[key])
-    st.caption(f"Run {snapshot.run_id} · revision {snapshot.revision} · {snapshot.declaration.currency}, {snapshot.declaration.price_unit}, tax-exclusive")
+    st.caption(f"Report version {snapshot.revision} · {snapshot.declaration.currency}, {snapshot.declaration.price_unit}, tax-exclusive")
     for statement in report.statements:
-        st.text(f"{statement.text} [{', '.join(statement.fact_ids)}]")
+        st.text(statement.text)
     book = load_workbook(BytesIO(payload), read_only=True, data_only=True)
     try:
         for name in ("Approved Matches", "Open Items"):

@@ -17,7 +17,7 @@ LONG_LEAD_TIME_THRESHOLD = 14
 OUTPUT_FILENAME = "price_comparison_report.xlsx"
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-SAMPLE_INPUT_DIR = PROJECT_ROOT / "data" / "sample_inputs"
+SAMPLE_INPUT_DIR = PROJECT_ROOT / "examples" / "demo" / "exact"
 SAMPLE_OUTPUT_DIR = PROJECT_ROOT / "data" / "sample_outputs"
 
 CURRENT_REQUIRED_COLUMNS = [

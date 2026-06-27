@@ -93,6 +93,6 @@ def demonstrate(model_path, output):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model-path", type=Path, required=True)
-    parser.add_argument("--output-dir", type=Path, default=ROOT / "docs/evidence/M06/demo")
+    parser.add_argument("--output-dir", type=Path, default=ROOT / ".venv/demo-output")
     args = parser.parse_args()
     demonstrate(args.model_path, args.output_dir)

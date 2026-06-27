@@ -67,7 +67,7 @@ Follow the [M05 manual procedure](M05_REVIEW_WORKFLOW.md#verification-and-manual
 
 ## M06 frozen reproduction
 
-Use the README score command with the saved freeze and a fresh output directory. Any application/scorer/model-byte drift fails before scoring. Keep the original evidence. To reproduce installation, create a separate environment, install both requirements files, run pip check and the complete pytest command, then rerun the frozen evaluator with the existing verified local model.
+Use the tagged-checkout command in [the release report](M06_EVALUATION_AND_RELEASE.md#reproduce-at-eval-baseline) with the saved freeze and a fresh output directory. Any application/scorer/model-byte drift fails before scoring. Keep the original evidence. To reproduce installation, create a separate environment, install both requirements files, run pip check and the complete pytest command, then rerun the frozen evaluator with the existing verified local model.
 
 The benchmark has now been scored. Use development data for subsequent rule/model changes and disclose a new independently reviewed held-out benchmark for a fresh unbiased claim. The scripts.demo command produces catalog.xlsx, supplier.csv, reviewed-demo.xlsx and trace.json. [Demonstration procedure](DEMONSTRATION.md)
 

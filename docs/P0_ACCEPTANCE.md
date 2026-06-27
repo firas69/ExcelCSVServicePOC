@@ -1,6 +1,6 @@
 # P0 acceptance checklist
 
-This checklist applies the ten gates in planning/13_ACCEPTANCE_CRITERIA.md to the implemented P0 scope. All ten pass within the documented conservative parser and controlled synthetic evaluation scope. Historical planning statements about unavailable dependencies describe the pre-implementation baseline.
+This checklist applies the ten gates in the original acceptance plan (available at tag eval-baseline) to the implemented P0 scope. All ten pass within the documented conservative parser and controlled synthetic evaluation scope. Historical planning statements about unavailable dependencies describe the pre-implementation baseline.
 
 | Gate | Verification and scope |
 | --- | --- |
